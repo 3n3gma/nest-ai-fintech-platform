@@ -1,7 +1,4 @@
-# nest-ai-fintech-platform
-
-NEST was a founder-led fintech product prototype developed to improve financial literacy and create trusted FX marketplace experiences. The product was designed, tested and piloted with 180 users to validate user needs, onboarding flows and marketplace interactions.
-# NEST — AI Financial Education & FX Marketplace
+# NEST - AI Financial Education & FX Marketplace
 
 ![Project Status](https://img.shields.io/badge/status-MVP%20Prototype-blue)
 
