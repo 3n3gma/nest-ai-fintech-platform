@@ -94,3 +94,122 @@ Identified user challenges around:
 ## 2. Solution Design
 
 Designed an integrated experience combining:
+
+---
+
+## 3. MVP Development
+
+Built a functional prototype focused on validating:
+
+- User onboarding
+- Financial education journeys
+- AI-assisted learning
+- Marketplace workflows
+- Verification processes
+
+---
+
+## 4. User Validation
+
+Piloted the MVP with:
+
+**180+ users**
+
+Collected feedback to understand:
+
+- User engagement
+- Learning needs
+- Trust barriers
+- Marketplace expectations
+- Product improvement opportunities
+
+Insights from the pilot informed future product decisions and roadmap priorities.
+
+---
+
+# Key Features
+
+## AI Investment Educator
+
+Designed to help users:
+
+- Understand investment concepts
+- Ask financial questions
+- Build financial confidence
+- Navigate complex financial topics
+
+---
+
+## FX Matching Marketplace
+
+Designed around:
+
+- User requirements
+- Matching logic
+- Verification processes
+- Trust mechanisms
+
+---
+
+## User-Centred Financial Experience
+
+Focused on reducing friction by combining:
+
+- Education before action
+- Personalised guidance
+- Simplified workflows
+- Trust-building processes
+
+---
+
+# Product Operations Thinking
+
+NEST was developed using a product operations mindset:
+
+## Problem → Discovery → Solution → Validation → Improvement
+
+Key considerations included:
+
+- Understanding user needs before building
+- Designing workflows rather than isolated features
+- Balancing user experience with trust and operational requirements
+- Testing assumptions through real user feedback
+- Iterating based on evidence
+
+---
+
+# Future Opportunities
+
+Potential future enhancements include:
+
+- AI-powered financial coaching
+- Personalised investment learning journeys
+- Risk profiling
+- Financial goal planning
+- Enhanced marketplace intelligence
+- Automated compliance support
+
+---
+
+# Lessons Learned
+
+Building NEST reinforced the importance of:
+
+- Starting with user problems rather than technology
+- Designing systems that users can trust
+- Combining AI capability with human-centred experiences
+- Validating assumptions early through experimentation
+- Building products that are useful, not just innovative
+
+---
+
+# Project Context
+
+NEST represents a founder-led fintech product exploration focused on the intersection of:
+
+- Artificial Intelligence
+- Financial inclusion
+- Digital products
+- User experience
+- Marketplace design
+- Responsible technology adoption
